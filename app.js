@@ -97,7 +97,7 @@ let activeMediaRecorder = null;
 let activeMediaStream = null;
 let activeRecordingTimer = null;
 
-const whatsappNumber = "573108853158";
+const whatsappNumber = "573001330213";
 
 const money = new Intl.NumberFormat("en-US", {
   style: "currency",
